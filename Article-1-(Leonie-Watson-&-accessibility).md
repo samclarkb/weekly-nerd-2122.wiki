@@ -1,4 +1,4 @@
-Welcome to my report of accessibility! I will discuss what I've learned about accessibility the past few months and why I think it is so important 
+Welcome to my report of accessibility! I will discuss what I've learned about accessibility the past few months and why I think it is so important. 
 
 ## What is accessibility?
 Accessibility for me 
