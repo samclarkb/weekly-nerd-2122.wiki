@@ -8,7 +8,18 @@ React is a library for Javascript owned by Facebook. Generally speaken a library
 ## Why REACT?
 
 ## Practical exemples
+If you run the following command in the terminal, REACT is setting up the structure of your REACY application. Before you can run this command, make sure you've downloaded node. If you want to check if node or wich version of node is installed, you can run the command _node -v_
 
-https://reactjs.org/
-https://www.youtube.com/watch?v=hQAHSlTtcmY
+```js
+npm create-react-app .
+```
+
+**Sources:**
+- https://reactjs.org/
+- https://www.youtube.com/watch?v=hQAHSlTtcmY
+
+
+
+
+
 
