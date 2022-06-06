@@ -14,9 +14,14 @@ For the main assignment for _Human Centered Design_ we had the chance to test ou
 
 ## Things we can implement to make the web more accessible 
 
-**I would like to give a few examples of how developers can make the web more accessible:**
-- 
+I would like to give a few examples of how developers can make the web more accessible:
+
 -
 -
 -
--
+
+**Source:**
+
+- https://inclusivedesignprinciples.org/
+
+
