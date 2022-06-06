@@ -1,4 +1,4 @@
-### Article 1 (accessibility)  
+# Accessibility  
 Welcome to my report of accessibility! I will discuss what I've learned about accessibility the past few months and why I think it is so important. Larissa Klaassen and Leonie Watson are the women who inspired me to write about accessibility. 
 
 <img src='https://github.com/samclarkb/weekly-nerd-2122/blob/master/accessibility.jpeg' width='500px' />
