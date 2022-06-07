@@ -13,6 +13,9 @@ Whatever code is written in JavaScript can be converted to TypeScript by changin
 ## Why Typescript instead of Javascript?
 Typescript is a static typed language where Javascript is a dynamically typed language. A static typed language checks the type of a variable while compiling and a dynamically typed language checks the type of a variable at run time. The advantage of Typescript is that errors or bugs occur at a very early stage. This can save up a lot of time. The advantage of Javascript is that you can write code a bit faster. You don't have to specify the type of a variable.
 
+
+<img src='https://github.com/samclarkb/weekly-nerd-2122/blob/master/javascriptError.png' width='500px' height='300px' /> <img src='https://github.com/samclarkb/weekly-nerd-2122/blob/master/typescriptError.png' width='500px' height='300px' />
+
 **Source:**
 
 - https://www.youtube.com/watch?v=ahCwqrYpIuM
