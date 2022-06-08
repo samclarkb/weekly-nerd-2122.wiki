@@ -18,6 +18,8 @@ For the main assignment for _Human Centered Design_ we had the chance to test ou
 I would like to give a few examples of how developers can make the web more accessible:
 
 - Make sure you have alternatives for your content. Think about alt text, a transcript, audio description, or sign language. for example ``` alt="Two brown dogs who are playing with each other in a garden" ```
+<img src='https://github.com/samclarkb/weekly-nerd-2122/blob/master/twoDogsPlaying.jpeg' width='300px' />
+
 - Add an tabindex for each element you want to been seen/heard by the user. This way, you make shore every content is accessible for users who use tab for navigation ``` tabindex="0" ```
 - 'Infinite scrolling' can be problematic, especially for users navigating by keyboard because they can't get past the stream of refreshing content. Give the option to turn off this feature and replace it with a 'load more' button.
 - Use consistent web and platform design patterns to help build familiarity and understanding.
@@ -26,5 +28,5 @@ I would like to give a few examples of how developers can make the web more acce
 **Source:**
 
 - https://inclusivedesignprinciples.org/
-- 
+- https://www.youtube.com/watch?v=7kUVeVBhXvI
 
