@@ -3,10 +3,9 @@ Welcome to my report of REACT! I will discuss what I've learned about REACT the 
 
 <img src='https://github.com/samclarkb/weekly-nerd-2122/blob/master/ReactLogo.jpeg' width='500px' />
 
-## What is REACT?
-React is a framework for Javascript owned by Facebook. Generally speaken a framework is a collection of pre written code. These pre written code snippets cause to faster development and led to fewer errors. 
+## What is REACT and why should you use it?
+React is a framework for Javascript owned by Facebook. Generally speaken a framework is a collection of pre written code. These pre written code snippets cause to faster development and led to fewer errors. REACT runs in the browser but it can also be used making full stack web apps by communicating with the server.
 
-## Why REACT?
 Now you what a Javascript framework does and what React is, you are probably wondering why REACT is the most common one beneath al the other Javascript frameworks. There are roughly over 220,000 live websites using React. Also big companies like Apple, Netflix, Facebook, Paypal, Airbnb and many others are already using REACT as a Javascript framework. Due to the increasing number of companies using react, more programmers, especially beginning programmers, are getting into REACT. 
 
 One of the main benefits of React are reusable components. Reusable components are components you can use multiple times. This feature saves programmers a lot of time. Unlike some other frameworks, React is also available for programming mobile native applications both for Android and IOS. Among all the other javascript frameworks, Javascript is also the who framework who is most similar to Javascript. So if you Javascript, REACT is not hard getting in to. 
